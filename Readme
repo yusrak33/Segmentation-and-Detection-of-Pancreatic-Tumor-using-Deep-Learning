@@ -1,0 +1,14 @@
+Segmentation-and-Detection-of-Pancreatic-Tumor-using-Deep-Learning
+This aims to automate the process of identifying pancreatic tumors in CT scan images. It uses deep learning models to segment the pancreas, detect tumors, and classify them as benign or malignant. The pipeline includes:
+
+U-Net for pancreas segmentation
+
+YOLOv5 for tumor detection
+
+A CNN-based classifier for tumor type
+
+SQLite for storing results
+
+PDF report generation for final output
+
+It’s a complete end-to-end system designed to support early and accurate detection of pancreatic cancer.
